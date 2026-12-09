@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DoodleJump/DoodleJump.vcxproj" Id="7d9f65ed-212b-4ed9-b4a4-26d61d255f7e" />
+</Solution>
