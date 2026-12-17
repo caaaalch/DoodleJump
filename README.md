@@ -42,9 +42,9 @@ Non è un prodotto commerciale.
 Il progetto verrà sviluppato gradualmente, suddividendo il lavoro in diverse fasi. Ogni fase dovrà essere completata e verificata prima di procedere con la successiva.
 
 ### 01. Configurazione iniziale
-- [ ] Creazione e configurazione del progetto C++.
-- [ ] Integrazione della libreria Immediate2D.
-- [ ] Creazione della finestra e del ciclo di gioco.
+- [x] Creazione e configurazione del progetto C++.
+- [x] Integrazione della libreria Immediate2D.
+- [x] Creazione della finestra e del ciclo di gioco.
 
 ### 02. Personaggio e movimento
 - [ ] Creazione e visualizzazione del personaggio.
