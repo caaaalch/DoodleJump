@@ -36,3 +36,52 @@ Il giocatore controlla un personaggio che deve saltare continuamente sulle piatt
 Questo software è stato realizzato esclusivamente a scopo didattico, nell'ambito di un progetto scolastico, per mettere in pratica le conoscenze acquisite durante lo studio del linguaggio C++.
 
 Non è un prodotto commerciale.
+
+## Roadmap di sviluppo
+
+Il progetto verrà sviluppato gradualmente, suddividendo il lavoro in diverse fasi. Ogni fase dovrà essere completata e verificata prima di procedere con la successiva.
+
+### 01. Configurazione iniziale
+- [ ] Creazione e configurazione del progetto C++.
+- [ ] Integrazione della libreria Immediate2D.
+- [ ] Creazione della finestra e del ciclo di gioco.
+
+### 02. Personaggio e movimento
+- [ ] Creazione e visualizzazione del personaggio.
+- [ ] Implementazione del movimento orizzontale.
+- [ ] Gestione dei comandi A e D.
+
+### 03. Gravità e salto
+- [ ] Implementazione della gravità.
+- [ ] Gestione della velocità e della posizione verticale.
+- [ ] Implementazione del salto automatico.
+
+### 04. Piattaforme
+- [ ] Creazione e gestione delle piattaforme.
+- [ ] Generazione casuale delle piattaforme.
+- [ ] Distribuzione delle piattaforme in altezza.
+
+### 05. Collisioni
+- [ ] Rilevamento delle collisioni tra personaggio e piattaforme.
+- [ ] Implementazione del rimbalzo automatico.
+- [ ] Gestione delle collisioni durante la salita e la discesa.
+
+### 06. Background e scorrimento
+- [ ] Creazione del background.
+- [ ] Implementazione dello scorrimento verticale.
+- [ ] Gestione e generazione delle piattaforme durante lo scorrimento.
+
+### 07. Punteggio
+- [ ] Implementazione del sistema di punteggio.
+- [ ] Visualizzazione dell'altezza raggiunta.
+- [ ] Incremento graduale della difficoltà.
+
+### 08. Fine partita
+- [ ] Rilevamento della caduta del personaggio.
+- [ ] Creazione della schermata Game Over.
+- [ ] Possibilità di ricominciare la partita.
+
+### 09. Test e rifinitura
+- [ ] Correzione di eventuali bug.
+- [ ] Ottimizzazione e organizzazione del codice.
+- [ ] Test del gioco completo.
